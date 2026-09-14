@@ -2,6 +2,44 @@
 
 A full-stack, AI-assisted league management application for tracking teams, recording match results, and publishing live standings.
 
+## Quick start for new users
+
+### 1. Clone the project
+```bash
+git clone <your-repo-url>
+cd Sports-League-Scoreboard
+```
+
+### 2. Start the backend
+```powershell
+cd backend
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+### 3. Start the frontend
+Open a second terminal and run:
+```powershell
+cd frontend
+npm install
+npm run dev -- --host 0.0.0.0
+```
+
+### 4. Open the app
+Open this in your browser:
+```text
+http://localhost:5173/
+```
+
+If the port changes because 5173 is busy, Vite will print the new port in the terminal. Use that URL instead.
+
+### 5. Optional: run tests
+```powershell
+cd backend
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+---
+
 ## 1. Project overview
 This project is designed for local-first sports leagues and small competition organizers who need a simple way to:
 - manage team rosters,
