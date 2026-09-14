@@ -27,30 +27,30 @@ A professional sports dashboard for creating teams, recording match results, and
 ### Hero preview
 ```text
 ╔════════════════════════════════════════════════════════════════════════════════════╗
-║                    SPORTS LEAGUE SCOREBOARD                                   ║
-║                  Manage results. Track momentum. Win more.                   ║
-║                                                                              ║
-║  Teams in league: 12      Matches played: 84      Last update: 2 mins ago     ║
-║                                                                              ║
-║  ┌────────────────────┐  ┌────────────────────┐  ┌────────────────────┐     ║
-║  │  Team A       29   │  │  Team B       26   │  │  Team C       24   │     ║
-║  │  Wins: 9          │  │  Wins: 8          │  │  Wins: 7          │     ║
-║  │  GD: +20          │  │  GD: +14          │  │  GD: +9           │     ║
-║  └────────────────────┘  └────────────────────┘  └────────────────────┘     ║
-║                                                                              ║
-║  Recent result: Team A 2 - 1 Team B     [ Update score ]                     ║
+║                    SPORTS LEAGUE SCOREBOARD                                        ║
+║                  Manage results. Track momentum. Win more.                         ║
+║                                                                                    ║
+║  Teams in league: 12      Matches played: 84      Last update: 2 mins ago          ║
+║                                                                                    ║
+║  ┌────────────────────┐  ┌────────────────────┐  ┌────────────────────┐            ║
+║  │  Team A       29   │  │  Team B       26   │  │  Team C       24   │            ║
+║  │  Wins: 9           │  │  Wins: 8           │  │  Wins: 7           │            ║
+║  │  GD: +20           │  │  GD: +14           │  │  GD: +9            │            ║
+║  └────────────────────┘  └────────────────────┘  └────────────────────┘            ║
+║                                                                                    ║
+║  Recent result: Team A 2 - 1 Team B     [ Update score ]                           ║
 ╚════════════════════════════════════════════════════════════════════════════════════╝
 ```
 
 ### Scorecard preview
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ Match update panel                                                          │
-│ Team A  [ 2 ] : [ 1 ]  Team B       [ Save result ]                         │
-│                                                                            │
-│ Home team: Team A      Away team: Team B                                   │
-│ Final result: 2 - 1                                                         │
-│ Status: Recorded successfully                                               │
+│ Match update panel                                                           │
+│ Team A  [ 2 ] : [ 1 ]  Team B       [ Save result ]                          │
+│                                                                              │
+│ Home team: Team A      Away team: Team B                                     │
+│ Final result: 2 - 1                                                          │
+│ Status: Recorded successfully                                                │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
