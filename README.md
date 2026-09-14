@@ -114,17 +114,17 @@ This is the actual layout style of the app interface:
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ LEAGUE OPS                          LIVE STANDINGS     ⚽  Matchday 12       │
-│ SPORTS LEAGUE SCOREBOARD                                                    │
+│ LEAGUE OPS                          LIVE STANDINGS     ⚽ Matchday 12        │
+│ SPORTS LEAGUE SCOREBOARD                                                     │
 ├──────────────────────────────────────────────────────────────────────────────┤
-│ Add team                                       │ Record match              │
-│ Team name: [ Team D ______ ]                  │ Home team: [ Team A ]     │
-│ [ + Add team ]                                │ Away team: [ Team B ]     │
-│                                               │ Home score: [ 2 ]         │
-│                                               │ Away score: [ 1 ]         │
-│                                               │ [ Save match ]            │
+│ Add team                                       │ Record match                │
+│ Team name: [ Team D ______ ]                  │ Home team: [ Team A ]        │
+│ [ + Add team ]                                │ Away team: [ Team B ]        │
+│                                               │ Home score: [ 2 ]            │
+│                                               │ Away score: [ 1 ]            │
+│                                               │ [ Save match ]               │
 ├──────────────────────────────────────────────────────────────────────────────┤
-│ Standings                                                                   │
+│ Standings                                                                    │
 │ #   Team        P   W   D   L   GF  GA  GD   PTS                             │
 │ 1   Team A      12  9   2   1  27  7  +20  29                                │
 │ 2   Team B      12  8   2   2  24 10  +14  26                                │
@@ -132,9 +132,9 @@ This is the actual layout style of the app interface:
 │ 4   Team D      12  5   2   5  16 18  -2   17                                │
 ├──────────────────────────────────────────────────────────────────────────────┤
 │ Recent matches                                                               │
-│ Team A   2 - 1   Team B            [update score]                           │
-│ Team C   0 - 0   Team D            [update score]                           │
-│ Team B   3 - 2   Team C            [update score]                           │
+│ Team A   2 - 1   Team B            [update score]                            │
+│ Team C   0 - 0   Team D            [update score]                            │
+│ Team B   3 - 2   Team C            [update score]                            │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -143,8 +143,8 @@ This dashboard-style interface gives the league manager a fast, dark sports look
 ### Mobile layout preview
 ```text
 ┌──────────────────────┐
-│ Sports League       │
-│ Scoreboard          │
+│ Sports League        │
+│ Scoreboard           │
 ├──────────────────────┤
 │ LIVE STANDINGS       │
 │ 1 Team A 29 pts      │
@@ -166,13 +166,13 @@ The mobile version keeps the same sports-dashboard feel while stacking the contr
 ### Landing page section
 ```text
 ╔══════════════════════════════════════════════════════════════╗
-║                     SPORTS LEAGUE                        ║
-║                    SCOREBOARD                            ║
-║                                                          ║
-║  Track teams • Record matches • View standings           ║
-║  Manage your league with a clean dashboard interface.    ║
-║                                                          ║
-║             [ Start managing league ]                    ║
+║                     SPORTS LEAGUE                            ║
+║                    SCOREBOARD                                ║
+║                                                              ║
+║  Track teams • Record matches • View standings               ║
+║  Manage your league with a clean dashboard interface.        ║
+║                                                              ║
+║             [ Start managing league ]                        ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
