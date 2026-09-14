@@ -1,6 +1,58 @@
 # Sports League Scoreboard
 
-A full-stack, AI-assisted league management application for tracking teams, recording match results, and publishing live standings.
+<div align="center">
+  <img src="https://img.shields.io/badge/Status-Active%20Demo-success" alt="Project status" />
+  <img src="https://img.shields.io/badge/Frontend-React-blue" alt="React frontend" />
+  <img src="https://img.shields.io/badge/Backend-FastAPI-green" alt="FastAPI backend" />
+  <img src="https://img.shields.io/badge/Database-SQLite-lightgrey" alt="SQLite database" />
+</div>
+
+## Fast, clean league tracking for modern tournaments
+
+A professional sports dashboard for creating teams, recording match results, and keeping standings accurate in real time. Built for small leagues, local tournaments, and organizers who want a simple interface without heavy setup.
+
+### Why choose this app?
+- Built for speed and clarity during live matchdays
+- Clean dashboard workflow for adding teams and results
+- Real-time standings with points, goal difference, and form data
+- Lightweight local setup with a modern web UI
+- Great foundation for future tournament features and analytics
+
+### Product highlights
+- Manage teams and fixtures in one place
+- Record scores with instant league-table updates
+- Track recent matches and standings history
+- Simple local-first workflow with a polished interface
+
+### Hero preview
+```text
+╔════════════════════════════════════════════════════════════════════════════════════╗
+║                    SPORTS LEAGUE SCOREBOARD                                   ║
+║                  Manage results. Track momentum. Win more.                   ║
+║                                                                              ║
+║  Teams in league: 12      Matches played: 84      Last update: 2 mins ago     ║
+║                                                                              ║
+║  ┌────────────────────┐  ┌────────────────────┐  ┌────────────────────┐     ║
+║  │  Team A       29   │  │  Team B       26   │  │  Team C       24   │     ║
+║  │  Wins: 9          │  │  Wins: 8          │  │  Wins: 7          │     ║
+║  │  GD: +20          │  │  GD: +14          │  │  GD: +9           │     ║
+║  └────────────────────┘  └────────────────────┘  └────────────────────┘     ║
+║                                                                              ║
+║  Recent result: Team A 2 - 1 Team B     [ Update score ]                     ║
+╚════════════════════════════════════════════════════════════════════════════════════╝
+```
+
+### Scorecard preview
+```text
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ Match update panel                                                          │
+│ Team A  [ 2 ] : [ 1 ]  Team B       [ Save result ]                         │
+│                                                                            │
+│ Home team: Team A      Away team: Team B                                   │
+│ Final result: 2 - 1                                                         │
+│ Status: Recorded successfully                                               │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
 
 ## Quick start for new users
 
@@ -56,6 +108,77 @@ This project is designed for local-first sports leagues and small competition or
 - review real-time standings,
 - persist league data across refreshes,
 - support multi-tab synchronization in the browser.
+
+### Website preview
+This is the actual layout style of the app interface:
+
+```text
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ LEAGUE OPS                          LIVE STANDINGS     ⚽  Matchday 12       │
+│ SPORTS LEAGUE SCOREBOARD                                                    │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Add team                                       │ Record match              │
+│ Team name: [ Team D ______ ]                  │ Home team: [ Team A ]     │
+│ [ + Add team ]                                │ Away team: [ Team B ]     │
+│                                               │ Home score: [ 2 ]         │
+│                                               │ Away score: [ 1 ]         │
+│                                               │ [ Save match ]            │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Standings                                                                   │
+│ #   Team        P   W   D   L   GF  GA  GD   PTS                             │
+│ 1   Team A      12  9   2   1  27  7  +20  29                                │
+│ 2   Team B      12  8   2   2  24 10  +14  26                                │
+│ 3   Team C      12  7   3   2  21 12  +9   24                                │
+│ 4   Team D      12  5   2   5  16 18  -2   17                                │
+├──────────────────────────────────────────────────────────────────────────────┤
+│ Recent matches                                                               │
+│ Team A   2 - 1   Team B            [update score]                           │
+│ Team C   0 - 0   Team D            [update score]                           │
+│ Team B   3 - 2   Team C            [update score]                           │
+└──────────────────────────────────────────────────────────────────────────────┘
+```
+
+This dashboard-style interface gives the league manager a fast, dark sports look with score entry, standings, and recent match tracking in one screen.
+
+### Mobile layout preview
+```text
+┌──────────────────────┐
+│ Sports League       │
+│ Scoreboard          │
+├──────────────────────┤
+│ LIVE STANDINGS       │
+│ 1 Team A 29 pts      │
+│ 2 Team B 26 pts      │
+│ 3 Team C 24 pts      │
+├──────────────────────┤
+│ Add Team             │
+│ [ Team D ______ ]    │
+│ [ + Add ]            │
+├──────────────────────┤
+│ Match: Team A v B    │
+│ [ 2 ] : [ 1 ]        │
+│ [ Save ]             │
+└──────────────────────┘
+```
+
+The mobile version keeps the same sports-dashboard feel while stacking the controls vertically for smaller screens.
+
+### Landing page section
+```text
+╔══════════════════════════════════════════════════════════════╗
+║                     SPORTS LEAGUE                        ║
+║                    SCOREBOARD                            ║
+║                                                          ║
+║  Track teams • Record matches • View standings           ║
+║  Manage your league with a clean dashboard interface.    ║
+║                                                          ║
+║             [ Start managing league ]                    ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
+This landing section is designed to feel like a modern sports dashboard before the user enters the main management view.
+
+---
 
 ## 2. Decision summary and trade-offs
 ### Why this architecture?
