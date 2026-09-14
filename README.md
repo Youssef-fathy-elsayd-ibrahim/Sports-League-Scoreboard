@@ -6,17 +6,26 @@ A full-stack, AI-assisted league management application for tracking teams, reco
 
 ### 1. Clone the project
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Youssef-fathy-elsayd-ibrahim/Sports-League-Scoreboard.git
 cd Sports-League-Scoreboard
 ```
 
-### 2. Start the backend
+### 2. Start the full app with one click (Windows)
+From the project root, run:
+```powershell
+.\run_app.bat
+```
+
+This starts both the FastAPI backend and the React frontend in separate terminals.
+
+### 3. Start manually if needed
+#### Backend
 ```powershell
 cd backend
 .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-### 3. Start the frontend
+#### Frontend
 Open a second terminal and run:
 ```powershell
 cd frontend
@@ -30,7 +39,7 @@ Open this in your browser:
 http://localhost:5173/
 ```
 
-If the port changes because 5173 is busy, Vite will print the new port in the terminal. Use that URL instead.
+If port 5173 is already in use, Vite will choose another port and print it in the terminal. Use that URL instead.
 
 ### 5. Optional: run tests
 ```powershell
@@ -141,13 +150,18 @@ Sports-League-Scoreboard/
 ├── backend/
 │   ├── app/
 │   ├── tests/
-│   └── pyproject.toml
+│   ├── .venv/
+│   ├── pyproject.toml
+│   └── README.md
 ├── frontend/
 │   ├── src/
-│   └── package.json
+│   ├── package.json
+│   └── node_modules/
 ├── README.md
 ├── AGENTS.md
 ├── .gitignore
+├── run_app.bat
+├── run_app.ps1
 └── .github/ (optional for workflows)
 ```
 
@@ -166,7 +180,7 @@ Sports-League-Scoreboard/
 - Node.js
 - React + Vite
 - Centralized API client
-- Mock-first data layer for prototype
+- Live backend integration for team and standings updates
 
 ### Backend
 - Python 3.11
@@ -180,12 +194,12 @@ Sports-League-Scoreboard/
 - Service layer abstraction for database-agnostic logic
 
 ## 10. Local run summary
-1. Install frontend dependencies.
-2. Install backend dependencies with `uv`.
-3. Start the frontend dev server.
-4. Start the FastAPI backend.
-5. Use the app to add teams and record scores.
-6. Verify standings update and data persists.
+1. Open the project root in a terminal.
+2. Start the app with `run_app.bat` for the easiest Windows launch.
+3. Or start the backend and frontend manually using the commands above.
+4. Use the app to add teams and record scores.
+5. Confirm standings update and data persists in SQLite.
+6. If the frontend port changes, use the Vite-reported port from the terminal.
 
 ## 11. Known constraints
 - This is a local-first project intended for easy setup and fast iteration.
