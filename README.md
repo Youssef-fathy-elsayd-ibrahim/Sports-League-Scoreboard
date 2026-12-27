@@ -1,4 +1,6 @@
-# Sports League Scoreboard
+<h1 align="center">
+  Sports League Scoreboard
+</h1>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Status-Active%20Demo-success" alt="Project status" />
@@ -6,6 +8,16 @@
   <img src="https://img.shields.io/badge/Backend-FastAPI-green" alt="FastAPI backend" />
   <img src="https://img.shields.io/badge/Database-SQLite-lightgrey" alt="SQLite database" />
 </div>
+
+<p align="center">
+  <img
+    src="assets/images/sports_league_scoreboard.png"
+    alt="Egyptian E-commerce Product Intelligence Collector - Project Cover"
+    width="700"
+  />
+</p>
+
+
 
 ## Fast, clean league tracking for modern tournaments
 
